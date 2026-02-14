@@ -1,0 +1,69 @@
+{
+  "heading": "G6Image Prompt Writing_mcqs",
+  "topics": [
+    {
+      "heading": "Image Prompt Writing",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["What does the word \"fascinating\" mean?"],
+    "options": [
+      { "text": "Very confusing" },
+      { "text": "Very boring" },
+      { "text": "Very interesting" },
+      { "text": "Very noisy" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["What does \"scanning\" mean in the context of the sentence?"],
+    "options": [
+      { "text": "Destroying something" },
+      { "text": "Fixing something" },
+      { "text": "Looking over something carefully" },
+      { "text": "Forgetting something" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["Which idiom means \"to do something difficult you have been avoiding\"?"],
+    "options": [
+      { "text": "Break the ice" },
+      { "text": "Bite the bullet" },
+      { "text": "Hit the sack" },
+      { "text": "Let the cat out of the bag" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which sentence correctly uses the idiom \"make two ends meet\"?"],
+    "options": [
+      { "text": "They worked extra hours to make two ends meet." },
+      { "text": "She ran fast to make two ends meet." },
+      { "text": "I ate quickly to make two ends meet." },
+      { "text": "He laughed loudly to make two ends meet." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["In the sentence using \"echoing,\" where was the laughter heard?"],
+    "options": [
+      { "text": "In a crowded market" },
+      { "text": "Inside a noisy park" },
+      { "text": "Through the empty hallway" },
+      { "text": "In a busy classroom" }
+    ],
+    "answer": 2
+  }
+]
+
+
+
+
+    }
+  ]
+}
